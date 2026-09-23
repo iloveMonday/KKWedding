@@ -36,6 +36,20 @@ body {
     align-items: center;
 }
 
+.info{
+    width: 250px;
+    min-height: 150px;
+    margin: 10px;
+}
+
+#info-box{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* align-items: center; */
+    justify-content: center;
+}
+
 #photo{
     display: block;
     width: 50vw;
